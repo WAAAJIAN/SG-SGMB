@@ -5,13 +5,53 @@
 	(uuid "b172e4a5-d9fb-488b-8521-d5778a7acb4c")
 	(paper "A4")
 	(lib_symbols)
-	(no_connect
-		(at 6.35 11.43)
-		(uuid "98fee663-f97d-4ca0-bf86-42da7df144ee")
+	(text "04/06/26"
+		(exclude_from_sim no)
+		(at 211.836 193.294 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 194 0 0 1)
+			)
+		)
+		(uuid "a208ff1b-29eb-4de2-9204-dabb08497e41")
+	)
+	(text "Author: Lim Wei Jian"
+		(exclude_from_sim no)
+		(at 273.05 189.992 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "a5faf2e2-b4d3-48e0-84f2-daf1610e1d35")
+	)
+	(text "V2.0"
+		(exclude_from_sim no)
+		(at 271.018 193.548 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 194 0 0 1)
+			)
+		)
+		(uuid "d7103cb2-9f8f-4c41-8864-7973d53e914e")
+	)
+	(text "SpiderGwen Main Board (High-level Overview)\n"
+		(exclude_from_sim no)
+		(at 209.55 189.738 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 194 0 0 1)
+			)
+		)
+		(uuid "db8e68cb-7840-4bf7-95fa-c2464f7585a3")
 	)
 	(wire
 		(pts
-			(xy 143.51 90.17) (xy 143.51 104.14)
+			(xy 176.53 106.68) (xy 176.53 120.65)
 		)
 		(stroke
 			(width 0)
@@ -21,7 +61,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 69.85) (xy 106.68 69.85)
+			(xy 128.27 86.36) (xy 139.7 86.36)
 		)
 		(stroke
 			(width 0)
@@ -31,7 +71,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 49.53) (xy 106.68 49.53)
+			(xy 128.27 66.04) (xy 139.7 66.04)
 		)
 		(stroke
 			(width 0)
@@ -41,7 +81,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 55.88) (xy 152.4 55.88)
+			(xy 173.99 72.39) (xy 185.42 72.39)
 		)
 		(stroke
 			(width 0)
@@ -51,7 +91,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 64.77) (xy 106.68 64.77)
+			(xy 128.27 81.28) (xy 139.7 81.28)
 		)
 		(stroke
 			(width 0)
@@ -61,7 +101,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 44.45) (xy 106.68 44.45)
+			(xy 128.27 60.96) (xy 139.7 60.96)
 		)
 		(stroke
 			(width 0)
@@ -71,7 +111,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 82.55) (xy 151.13 82.55)
+			(xy 173.99 99.06) (xy 184.15 99.06)
 		)
 		(stroke
 			(width 0)
@@ -81,7 +121,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 74.93) (xy 106.68 74.93)
+			(xy 128.27 91.44) (xy 139.7 91.44)
 		)
 		(stroke
 			(width 0)
@@ -91,7 +131,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 104.14) (xy 143.51 104.14)
+			(xy 173.99 120.65) (xy 176.53 120.65)
 		)
 		(stroke
 			(width 0)
@@ -101,7 +141,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 62.23) (xy 106.68 62.23)
+			(xy 128.27 78.74) (xy 139.7 78.74)
 		)
 		(stroke
 			(width 0)
@@ -111,7 +151,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 53.34) (xy 152.4 53.34)
+			(xy 173.99 69.85) (xy 185.42 69.85)
 		)
 		(stroke
 			(width 0)
@@ -121,7 +161,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 87.63) (xy 146.05 106.68)
+			(xy 179.07 104.14) (xy 179.07 123.19)
 		)
 		(stroke
 			(width 0)
@@ -131,7 +171,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 106.68) (xy 140.97 106.68)
+			(xy 179.07 123.19) (xy 173.99 123.19)
 		)
 		(stroke
 			(width 0)
@@ -141,7 +181,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 109.22) (xy 140.97 109.22)
+			(xy 181.61 125.73) (xy 173.99 125.73)
 		)
 		(stroke
 			(width 0)
@@ -151,7 +191,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 72.39) (xy 106.68 72.39)
+			(xy 128.27 88.9) (xy 139.7 88.9)
 		)
 		(stroke
 			(width 0)
@@ -161,7 +201,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 58.42) (xy 152.4 58.42)
+			(xy 173.99 74.93) (xy 185.42 74.93)
 		)
 		(stroke
 			(width 0)
@@ -171,7 +211,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 46.99) (xy 106.68 46.99)
+			(xy 128.27 63.5) (xy 139.7 63.5)
 		)
 		(stroke
 			(width 0)
@@ -181,7 +221,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 41.91) (xy 106.68 41.91)
+			(xy 128.27 58.42) (xy 139.7 58.42)
 		)
 		(stroke
 			(width 0)
@@ -191,7 +231,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 85.09) (xy 148.59 109.22)
+			(xy 181.61 101.6) (xy 181.61 125.73)
 		)
 		(stroke
 			(width 0)
@@ -201,7 +241,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 67.31) (xy 106.68 67.31)
+			(xy 128.27 83.82) (xy 139.7 83.82)
 		)
 		(stroke
 			(width 0)
@@ -211,7 +251,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 111.76) (xy 140.97 111.76)
+			(xy 184.15 128.27) (xy 173.99 128.27)
 		)
 		(stroke
 			(width 0)
@@ -221,7 +261,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 85.09) (xy 148.59 85.09)
+			(xy 173.99 101.6) (xy 181.61 101.6)
 		)
 		(stroke
 			(width 0)
@@ -231,7 +271,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 50.8) (xy 152.4 50.8)
+			(xy 173.99 67.31) (xy 185.42 67.31)
 		)
 		(stroke
 			(width 0)
@@ -241,7 +281,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 52.07) (xy 106.68 52.07)
+			(xy 128.27 68.58) (xy 139.7 68.58)
 		)
 		(stroke
 			(width 0)
@@ -251,7 +291,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 87.63) (xy 146.05 87.63)
+			(xy 173.99 104.14) (xy 179.07 104.14)
 		)
 		(stroke
 			(width 0)
@@ -261,7 +301,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 90.17) (xy 143.51 90.17)
+			(xy 173.99 106.68) (xy 176.53 106.68)
 		)
 		(stroke
 			(width 0)
@@ -271,7 +311,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 82.55) (xy 151.13 111.76)
+			(xy 184.15 99.06) (xy 184.15 128.27)
 		)
 		(stroke
 			(width 0)
@@ -280,7 +320,7 @@
 		(uuid "fd694991-1c8e-4a93-8162-217f66fead8e")
 	)
 	(sheet
-		(at 106.68 39.37)
+		(at 139.7 55.88)
 		(size 34.29 55.88)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -296,7 +336,7 @@
 		)
 		(uuid "19bc62f3-58d9-433d-8632-db16725768e7")
 		(property "Sheetname" "ESP32-S3"
-			(at 106.68 38.6584 0)
+			(at 139.7 55.1684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -307,7 +347,7 @@
 			)
 		)
 		(property "Sheetfile" "ESP32-S3.kicad_sch"
-			(at 106.68 95.8346 0)
+			(at 139.7 112.3446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -318,7 +358,7 @@
 			)
 		)
 		(pin "CHIP_PU" input
-			(at 140.97 90.17 0)
+			(at 173.99 106.68 0)
 			(uuid "c46c9f76-7939-47ec-bf31-02feb57ccbbc")
 			(effects
 				(font
@@ -328,7 +368,7 @@
 			)
 		)
 		(pin "ESP_GPIO0" input
-			(at 140.97 87.63 0)
+			(at 173.99 104.14 0)
 			(uuid "e3d6791b-d118-4535-8caf-085bd861d155")
 			(effects
 				(font
@@ -338,7 +378,7 @@
 			)
 		)
 		(pin "ESP_RXD0" input
-			(at 140.97 85.09 0)
+			(at 173.99 101.6 0)
 			(uuid "e7ecf1c8-a1bf-457e-85cf-9c752138579e")
 			(effects
 				(font
@@ -348,7 +388,7 @@
 			)
 		)
 		(pin "ESP_TXD0" input
-			(at 140.97 82.55 0)
+			(at 173.99 99.06 0)
 			(uuid "3fd463f3-8e28-4fb7-94c7-731a24d75199")
 			(effects
 				(font
@@ -358,7 +398,7 @@
 			)
 		)
 		(pin "ESP_GPIO5" input
-			(at 106.68 52.07 180)
+			(at 139.7 68.58 180)
 			(uuid "8174ca06-6da7-4a13-a37e-5103a3464578")
 			(effects
 				(font
@@ -368,7 +408,7 @@
 			)
 		)
 		(pin "ESP_GPIO6" input
-			(at 106.68 49.53 180)
+			(at 139.7 66.04 180)
 			(uuid "3e34f9d9-aafa-462a-9bcb-8eab775edf75")
 			(effects
 				(font
@@ -378,7 +418,7 @@
 			)
 		)
 		(pin "ESP_GPIO10" input
-			(at 140.97 50.8 0)
+			(at 173.99 67.31 0)
 			(uuid "b9746e18-5979-4159-bc2c-c156fb11a159")
 			(effects
 				(font
@@ -388,7 +428,7 @@
 			)
 		)
 		(pin "ESP_GPIO11" input
-			(at 140.97 55.88 0)
+			(at 173.99 72.39 0)
 			(uuid "106e5134-20cc-4602-81a8-4725b03a7683")
 			(effects
 				(font
@@ -398,7 +438,7 @@
 			)
 		)
 		(pin "ESP_GPIO12" input
-			(at 140.97 58.42 0)
+			(at 173.99 74.93 0)
 			(uuid "cd673698-5029-429b-820b-d810c9a62318")
 			(effects
 				(font
@@ -408,7 +448,7 @@
 			)
 		)
 		(pin "ESP_GPIO13" input
-			(at 140.97 53.34 0)
+			(at 173.99 69.85 0)
 			(uuid "64917a5d-ab55-4b63-bd51-af7a362c7151")
 			(effects
 				(font
@@ -418,7 +458,7 @@
 			)
 		)
 		(pin "ESP_GPIO17" input
-			(at 106.68 41.91 180)
+			(at 139.7 58.42 180)
 			(uuid "3eaf3e59-e200-4730-ba38-681db1341027")
 			(effects
 				(font
@@ -428,7 +468,7 @@
 			)
 		)
 		(pin "ESP_GPIO18" input
-			(at 106.68 44.45 180)
+			(at 139.7 60.96 180)
 			(uuid "619e3f18-ad87-4257-9af6-f7f711fc0dd4")
 			(effects
 				(font
@@ -438,7 +478,7 @@
 			)
 		)
 		(pin "ESP_GPIO4" input
-			(at 106.68 46.99 180)
+			(at 139.7 63.5 180)
 			(uuid "2475e9af-f2c0-41fc-a018-9a3f9925b60c")
 			(effects
 				(font
@@ -448,7 +488,7 @@
 			)
 		)
 		(pin "ESP_GPIO7" input
-			(at 106.68 62.23 180)
+			(at 139.7 78.74 180)
 			(uuid "04b612b0-b7d2-45f5-817f-ed6bac0347e6")
 			(effects
 				(font
@@ -458,7 +498,7 @@
 			)
 		)
 		(pin "ESP_GPIO8" input
-			(at 106.68 69.85 180)
+			(at 139.7 86.36 180)
 			(uuid "df029673-efb2-4771-873e-6093f981e015")
 			(effects
 				(font
@@ -468,7 +508,7 @@
 			)
 		)
 		(pin "ESP_GPIO9" input
-			(at 106.68 72.39 180)
+			(at 139.7 88.9 180)
 			(uuid "e78c0474-52f3-4f3d-8dd9-abab40880047")
 			(effects
 				(font
@@ -478,7 +518,7 @@
 			)
 		)
 		(pin "ESP_GPIO14" input
-			(at 106.68 74.93 180)
+			(at 139.7 91.44 180)
 			(uuid "841496ef-ca3e-4ef0-95ad-c829ac77ba06")
 			(effects
 				(font
@@ -488,7 +528,7 @@
 			)
 		)
 		(pin "ESP_GPIO15" input
-			(at 106.68 64.77 180)
+			(at 139.7 81.28 180)
 			(uuid "788cf779-4b68-4f18-bfe2-c73d37f599cc")
 			(effects
 				(font
@@ -498,7 +538,7 @@
 			)
 		)
 		(pin "ESP_GPIO16" input
-			(at 106.68 67.31 180)
+			(at 139.7 83.82 180)
 			(uuid "9b0c58b8-06ad-4789-b380-ec4f14156aba")
 			(effects
 				(font
@@ -516,7 +556,7 @@
 		)
 	)
 	(sheet
-		(at 63.5 39.37)
+		(at 96.52 55.88)
 		(size 31.75 40.64)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -532,7 +572,7 @@
 		)
 		(uuid "2675bed2-f8bf-4541-8f1e-8806ceb80bf9")
 		(property "Sheetname" "Peripherals"
-			(at 63.5 38.6584 0)
+			(at 96.52 55.1684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -543,7 +583,7 @@
 			)
 		)
 		(property "Sheetfile" "peripherals.kicad_sch"
-			(at 63.5 80.5946 0)
+			(at 96.52 97.1046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -554,7 +594,7 @@
 			)
 		)
 		(pin "I2C_SCL" input
-			(at 95.25 52.07 0)
+			(at 128.27 68.58 0)
 			(uuid "933fb607-fc63-42e5-b0c8-5a057dac84ae")
 			(effects
 				(font
@@ -564,7 +604,7 @@
 			)
 		)
 		(pin "I2C_SDA" input
-			(at 95.25 49.53 0)
+			(at 128.27 66.04 0)
 			(uuid "16c7b299-1f1b-4a17-9585-f33237b67aaa")
 			(effects
 				(font
@@ -574,7 +614,7 @@
 			)
 		)
 		(pin "SERVO_DIR" input
-			(at 95.25 46.99 0)
+			(at 128.27 63.5 0)
 			(uuid "64b2bb40-d215-4fcf-97e4-0cd6d1b442e8")
 			(effects
 				(font
@@ -584,7 +624,7 @@
 			)
 		)
 		(pin "SERVO_RX" input
-			(at 95.25 44.45 0)
+			(at 128.27 60.96 0)
 			(uuid "c7d62df9-71da-4aa9-aae7-8f9762370881")
 			(effects
 				(font
@@ -594,7 +634,7 @@
 			)
 		)
 		(pin "SERVO_TX" input
-			(at 95.25 41.91 0)
+			(at 128.27 58.42 0)
 			(uuid "c61e8158-a9e3-4fe2-9e5f-a4c3e523514b")
 			(effects
 				(font
@@ -604,7 +644,7 @@
 			)
 		)
 		(pin "SWITCH_0" input
-			(at 95.25 62.23 0)
+			(at 128.27 78.74 0)
 			(uuid "1f5ef719-3807-4499-b34c-19d80ab0dca7")
 			(effects
 				(font
@@ -614,7 +654,7 @@
 			)
 		)
 		(pin "SWITCH_1" input
-			(at 95.25 64.77 0)
+			(at 128.27 81.28 0)
 			(uuid "690cf55f-e0f2-4220-aee2-7ab857ca5a59")
 			(effects
 				(font
@@ -624,7 +664,7 @@
 			)
 		)
 		(pin "SWITCH_2" input
-			(at 95.25 67.31 0)
+			(at 128.27 83.82 0)
 			(uuid "508ff3ef-5e80-4363-be27-c1f8f874c3ad")
 			(effects
 				(font
@@ -634,7 +674,7 @@
 			)
 		)
 		(pin "SWITCH_3" input
-			(at 95.25 69.85 0)
+			(at 128.27 86.36 0)
 			(uuid "5afd9f46-9761-4495-99bf-5cacc433f58b")
 			(effects
 				(font
@@ -644,7 +684,7 @@
 			)
 		)
 		(pin "SWITCH_4" input
-			(at 95.25 72.39 0)
+			(at 128.27 88.9 0)
 			(uuid "26c6ecac-fab0-4aef-886b-0b0fbfe49b89")
 			(effects
 				(font
@@ -654,7 +694,7 @@
 			)
 		)
 		(pin "SWITCH_5" input
-			(at 95.25 74.93 0)
+			(at 128.27 91.44 0)
 			(uuid "4544f23a-eeb8-4269-953d-15d4e0161018")
 			(effects
 				(font
@@ -672,7 +712,7 @@
 		)
 	)
 	(sheet
-		(at 152.4 46.99)
+		(at 185.42 63.5)
 		(size 16.51 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -688,7 +728,7 @@
 		)
 		(uuid "5561d0e6-4c18-4338-b9d5-de54dacedf05")
 		(property "Sheetname" "RPi_interface"
-			(at 152.4 46.2784 0)
+			(at 185.42 62.7884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -699,7 +739,7 @@
 			)
 		)
 		(property "Sheetfile" "RPi_interface.kicad_sch"
-			(at 152.4 62.8146 0)
+			(at 185.42 79.3246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -710,7 +750,7 @@
 			)
 		)
 		(pin "SPIO_CE0" input
-			(at 152.4 50.8 180)
+			(at 185.42 67.31 180)
 			(uuid "6c8963ea-487d-4495-9eca-7278a0819a52")
 			(effects
 				(font
@@ -720,7 +760,7 @@
 			)
 		)
 		(pin "SPIO_MISO" input
-			(at 152.4 53.34 180)
+			(at 185.42 69.85 180)
 			(uuid "d1305bf3-1fb1-4bde-8c63-f45e38762733")
 			(effects
 				(font
@@ -730,7 +770,7 @@
 			)
 		)
 		(pin "SPIO_MOSI" input
-			(at 152.4 55.88 180)
+			(at 185.42 72.39 180)
 			(uuid "230d7dda-0072-4e4d-af4e-03a6d80c8c1f")
 			(effects
 				(font
@@ -740,7 +780,7 @@
 			)
 		)
 		(pin "SPIO_SCK" input
-			(at 152.4 58.42 180)
+			(at 185.42 74.93 180)
 			(uuid "a4471bb1-9367-47d9-b524-7c3acb9f0785")
 			(effects
 				(font
@@ -758,7 +798,7 @@
 		)
 	)
 	(sheet
-		(at 125.73 101.6)
+		(at 158.75 118.11)
 		(size 15.24 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -774,7 +814,7 @@
 		)
 		(uuid "b43bcf30-e686-4872-a4f7-c2a270bd3305")
 		(property "Sheetname" "Programmer"
-			(at 125.73 100.8884 0)
+			(at 158.75 117.3984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -785,7 +825,7 @@
 			)
 		)
 		(property "Sheetfile" "programmer.kicad_sch"
-			(at 125.73 114.8846 0)
+			(at 158.75 131.3946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -796,7 +836,7 @@
 			)
 		)
 		(pin "CHIP_PU" input
-			(at 140.97 104.14 0)
+			(at 173.99 120.65 0)
 			(uuid "83e58405-fbdb-4dac-9dc6-227f9a7a7390")
 			(effects
 				(font
@@ -806,7 +846,7 @@
 			)
 		)
 		(pin "ESP_GPIO0" input
-			(at 140.97 106.68 0)
+			(at 173.99 123.19 0)
 			(uuid "9873e163-ccaf-49c1-a6fb-cdf8c7f8431c")
 			(effects
 				(font
@@ -816,7 +856,7 @@
 			)
 		)
 		(pin "ESP_RXD0" input
-			(at 140.97 109.22 0)
+			(at 173.99 125.73 0)
 			(uuid "a2c9cb66-df25-4623-8bcb-ff3d363545e5")
 			(effects
 				(font
@@ -826,7 +866,7 @@
 			)
 		)
 		(pin "ESP_TXD0" input
-			(at 140.97 111.76 0)
+			(at 173.99 128.27 0)
 			(uuid "62521031-0352-42a2-a6f5-d59811b969a5")
 			(effects
 				(font
@@ -844,7 +884,7 @@
 		)
 	)
 	(sheet
-		(at 91.44 21.59)
+		(at 96.52 106.68)
 		(size 12.7 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -860,7 +900,7 @@
 		)
 		(uuid "f174dd23-072e-477e-be25-0335f5f63d3a")
 		(property "Sheetname" "Power_routes"
-			(at 91.44 20.8784 0)
+			(at 96.52 105.9684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -871,7 +911,7 @@
 			)
 		)
 		(property "Sheetfile" "power_routes.kicad_sch"
-			(at 91.44 32.3346 0)
+			(at 96.52 117.4246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
