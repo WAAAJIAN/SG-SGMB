@@ -9,7 +9,7 @@
 
 The **SG-SGMB** (SpiderGwen MotherBoard) is the embedded controller board at the heart of the SpiderGwen hexapod. It handles all real-time motor control and sensor interfacing, offloading these low-latency tasks from the Raspberry Pi brain. It physically stacks onto the Raspberry Pi via the 40-pin GPIO header and communicates over SPI0.
 
-Power is supplied externally by the **SG-SGPB** (SpiderGwen Power Board), which converts the 2S LiPo battery voltage into the servo and logic rails used by this board.
+Power is supplied externally by the **[SG-SGPB](https://github.com/WAAAJIAN/SG-SGPB)** (SpiderGwen Power Board), which converts the 2S LiPo battery voltage into the servo and logic rails used by this board.
 
 ---
 
@@ -152,7 +152,7 @@ idf.py -p /dev/ttyUSB0 flash monitor
 
 | Board | Repo | Function |
 |---|---|---|
-| SG-SGPB | `SG-SGPB/` | Power board — 2S LiPo → servo and logic rails |
+| SG-SGPB | [WAAAJIAN/SG-SGPB](https://github.com/WAAAJIAN/SG-SGPB) | Power board — 2S LiPo → servo and logic rails |
 | SG-RPi | `SG-RPi/` | Raspberry Pi gait controller (software) |
 
 ---
