@@ -21,7 +21,7 @@ Power is supplied externally by the **SG-SGPB** (SpiderGwen Power Board), which 
 | USB-to-UART Bridge | CP2102N (QFN-28) | USB-C programming interface |
 | Servo Line Driver | SN74LVC2G241 (VSSOP-8) | Half-duplex TX/RX isolation for servo bus |
 | IMU | MPU-6050 (QFN-24) | 6-axis gyro + accelerometer, I²C |
-| LDO Regulator | SGM2212-3.3 (SOT-223) | 3.3V rail from USB-C VBUS (programming only) |
+| LDO Regulator | SGM2212-3.3 (SOT-223) | 3.3V rail from +5V |
 | Host Interface | RPi 2×20 stacking header | Physical mount + SPI0 to Raspberry Pi |
 | Foot Switches | 6× Microswitches | Foot contact detection |
 | ESD Protection | LESD5D5.0CT1G (SOD-523) | USB D+/D− line protection |
@@ -32,14 +32,14 @@ Power is supplied externally by the **SG-SGPB** (SpiderGwen Power Board), which 
 
 ## Power Architecture
 
-Power is sourced from the **SG-SGPB** via a 6-pin connector. When programming via USB-C, the SGM2212 LDO provides 3.3V locally from VBUS.
+Power is sourced from the **SG-SGPB** via a 6-pin connector. +5V can also come from the Raspberry Pi header or from USB-C VBUS, and the SGM2212 LDO makes 3.3V from +5V, so the board can be programmed over USB-C without the SGPB.
 
 | Rail | Source | Consumers |
 |---|---|---|
 | +7.4V (servo) | SG-SGPB | ST3215 servos (×18) via servo connectors |
 | +5V | SG-SGPB or RPi 40-pin header (pins 2/4) | Board logic |
-| +3.3V (ESP) | ESP32-S3 internal regulator (from +5V) | MCU, IMU, logic |
-| +3.3V (LDO) | SGM2212 from USB-C VBUS | CP2102N, programming circuit only |
+| +ESP_3V3 | +3V3 through 0 Ω jumper R2 | ESP32-S3, IMU, servo buffer |
+| +3V3 | SGM2212 from +5V (also on J12 from SG-SGPB, see DESIGN_REPORT.md) | CP2102N, logic |
 
 ---
 
@@ -102,7 +102,7 @@ Power is sourced from the **SG-SGPB** via a 6-pin connector. When programming vi
 | IO35, IO36, IO37 | SPI PSRAM lines — do not use |
 | IO39–IO42 | JTAG — available for debug |
 | IO43 / IO44 | UART0 (TXD0/RXD0) — used for flashing and serial monitor |
-| IO19 / IO20 | USB D−/D+ — connected to USB-C via ESD protection |
+| IO19 / IO20 | Native USB D−/D+ — not connected (USB-C goes to the CP2102N) |
 
 ---
 
